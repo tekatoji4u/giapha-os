@@ -33,7 +33,7 @@ export async function updateSession(request: NextRequest) {
 
   // If env vars are missing, we cannot create a supabase client
   if (!supabaseUrl || !supabaseKey) {
-    if (request.nextUrl.pathname !== '/missing-db-config') {
+    if (!['/missing-db-config', '/manifest.webmanifest'].includes(request.nextUrl.pathname)) {
       const url = request.nextUrl.clone()
       url.pathname = '/missing-db-config'
       return NextResponse.redirect(url)

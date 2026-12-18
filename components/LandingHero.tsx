@@ -2,6 +2,7 @@
 
 import { m, Variants } from 'framer-motion'
 import { ArrowRight, Network, ShieldCheck, Sparkles, Users } from 'lucide-react'
+import Image from 'next/image'
 import Link from 'next/link'
 
 import { useI18n } from '@/lib/i18n/useI18n'
@@ -56,6 +57,7 @@ export default function LandingHero({ siteName }: LandingHeroProps) {
       <m.div
         className='flex flex-col items-center space-y-6 sm:space-y-8'
         variants={fadeIn}>
+        <Image src='/icon.png' alt='' width={96} height={96} className='rounded-2xl' unoptimized />
         <m.div
           whileHover={{ scale: 1.05 }}
           className='group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full border border-amber-200/50 bg-white/60 px-4 py-2 text-sm font-medium text-amber-800'>

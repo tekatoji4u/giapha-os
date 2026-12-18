@@ -50,6 +50,7 @@ export default function Footer({
             HomieLab
           </a>
         </p>
+        <p className="mt-2 text-sm font-medium text-stone-600">Powered by Hải Đăng</p>
       </div>
     </footer>
   )
