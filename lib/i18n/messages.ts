@@ -486,7 +486,7 @@ export const messages = {
     logout: 'Đăng xuất',
     processing: 'Đang xử lý...',
     back: 'Quay lại',
-    footerBy: 'bởi',
+    footerBy: 'thuộc hệ sinh thái',
     footerDisclaimer:
       'Nội dung có thể thiếu sót. Vui lòng đóng góp để gia phả chính xác hơn.',
     pendingTitle: 'Tài khoản chờ duyệt',
@@ -565,9 +565,9 @@ export const messages = {
     demoTitle: 'Demo công khai:',
     demoText:
       'Trang demo sử dụng dữ liệu mẫu hư cấu, không chứa thông tin của người thật. Không nên nhập thông tin cá nhân thật vào trang demo.',
-    contactTitle: 'Liên hệ & Góp ý',
+    contactTitle: 'Hệ sinh thái HD BizFlow',
     contactText:
-      'Nếu bạn có thắc mắc, đề xuất tính năng hoặc muốn báo lỗi khi sử dụng phần mềm, vui lòng gửi email về địa chỉ:',
+      'Khám phá các ứng dụng khác trong hệ sinh thái',
     show: 'Hiển thị',
     display: 'HIỂN THỊ',
     minimal: 'Tối giản',
@@ -1902,7 +1902,7 @@ export const messages = {
     logout: 'Log out',
     processing: 'Processing...',
     back: 'Back',
-    footerBy: 'by',
+    footerBy: 'is part of',
     footerDisclaimer:
       'Content may contain omissions. Please contribute to make the family tree more accurate.',
     pendingTitle: 'Account pending approval',
@@ -1980,9 +1980,9 @@ export const messages = {
     demoTitle: 'Public demo:',
     demoText:
       'The demo uses fictional sample data and contains no real-person information. Do not enter real personal information on the demo site.',
-    contactTitle: 'Contact & feedback',
+    contactTitle: 'HD BizFlow ecosystem',
     contactText:
-      'For questions, feature suggestions, or bug reports, please email:',
+      'Explore more apps from',
     show: 'Show',
     display: 'DISPLAY',
     minimal: 'Minimal',

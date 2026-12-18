@@ -22,9 +22,9 @@ export default function Footer({
             {t('footerDisclaimer')}
           </p>
         )}
-        <p className='flex items-center justify-center gap-2 opacity-80 transition-opacity hover:opacity-100'>
+        <p className='flex flex-wrap items-center justify-center gap-x-2 gap-y-1 opacity-80 transition-opacity hover:opacity-100'>
           <a
-            href='https://github.com/homielab/giapha-os'
+            href='https://github.com/tekatoji4u/giapha-os'
             target='_blank'
             rel='noopener noreferrer'
             className='inline-flex items-center gap-1.5 font-medium text-stone-600 transition-colors hover:text-amber-700'>
@@ -43,11 +43,11 @@ export default function Footer({
           </a>
           {t('footerBy')}
           <a
-            href='https://homielab.com'
+            href='https://www.hd-bizflow.vn/'
             target='_blank'
             rel='noopener noreferrer'
             className='inline-flex items-center gap-1.5 font-medium text-green-600 transition-colors hover:text-amber-700'>
-            HomieLab
+            HD BizFlow
           </a>
         </p>
         <p className="mt-2 text-sm font-medium text-stone-600">Powered by Hải Đăng</p>

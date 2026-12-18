@@ -1,7 +1,7 @@
 'use client'
 
 import { m } from 'framer-motion'
-import { ArrowLeft, Info, Mail, ShieldAlert } from 'lucide-react'
+import { ArrowLeft, Info, Globe, ShieldAlert } from 'lucide-react'
 import Link from 'next/link'
 
 import Footer from '@/components/Footer'
@@ -88,7 +88,7 @@ export default function AboutContent({ siteName }: AboutContentProps) {
 
               <div className='mt-8 mb-4 flex items-center gap-3 border-t border-stone-100 pt-8'>
                 <div className='rounded-xl bg-blue-50 p-2.5 text-blue-600'>
-                  <Mail className='size-5' />
+                  <Globe className='size-5' />
                 </div>
                 <h2 className='text-xl font-semibold text-stone-900'>
                   {t('contactTitle')}
@@ -99,9 +99,11 @@ export default function AboutContent({ siteName }: AboutContentProps) {
                 {t('contactText')}
                 {` `}
                 <a
-                  href='mailto:giaphaos@homielab.com'
+                  href='https://www.hd-bizflow.vn/'
+                  target='_blank'
+                  rel='noopener noreferrer'
                   className='mt-2 inline-flex items-center gap-1.5 font-medium text-amber-700 transition-colors hover:text-amber-600'>
-                  giaphaos@homielab.com
+                  HD BizFlow
                 </a>
               </p>
             </div>
