@@ -50,6 +50,7 @@ export default function LoginPage() {
   const [confirmPassword, setConfirmPassword] = useState('')
   const [ssoError, setSsoError] = useState(false)
   // Fail closed: SSO is hidden until the deployment explicitly enables it.
+  const inviteOnly = process.env.NEXT_PUBLIC_GIAPHA_INVITE_ONLY === 'true'
   const ssoDisabled = process.env.NEXT_PUBLIC_DISABLE_SSO !== 'false'
 
   const handleOAuthLogin = async (provider: 'google' | 'facebook') => {
@@ -104,7 +105,7 @@ export default function LoginPage() {
     setSsoError(false)
 
     try {
-      if (isLogin) {
+      if (isLogin || inviteOnly) {
         const { error } = await supabase.auth.signInWithPassword({
           email,
           password
@@ -277,7 +278,7 @@ export default function LoginPage() {
             <AuthAlerts error={error} successMessage={successMessage} />
 
             <SsoNotice
-              show={ssoDisabled || ssoError}
+              show={(!inviteOnly && ssoDisabled) || ssoError}
               text={ssoError ? t('ssoError') : t('ssoDisabled')}
             />
 
@@ -288,16 +289,22 @@ export default function LoginPage() {
                 <SsoButtons loading={loading} onOAuth={handleOAuthLogin} />
               )}
 
-              <AuthModeToggle
-                isLogin={isLogin}
-                isDemo={isDemo}
-                onToggle={(notice) => {
-                  setIsLogin(!isLogin)
-                  setError(notice)
-                  setSuccessMessage(null)
-                  setSsoError(false)
-                }}
-              />
+              {inviteOnly ? (
+                <p className='text-center text-sm text-stone-600'>
+                  {t('inviteOnlyNotice')}
+                </p>
+              ) : (
+                <AuthModeToggle
+                  isLogin={isLogin}
+                  isDemo={isDemo}
+                  onToggle={(notice) => {
+                    setIsLogin(!isLogin)
+                    setError(notice)
+                    setSuccessMessage(null)
+                    setSsoError(false)
+                  }}
+                />
+              )}
             </div>
           </form>
         </m.div>

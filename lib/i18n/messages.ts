@@ -47,7 +47,7 @@ export const messages = {
     adminUnknownRoleError: 'Lỗi không xác định khi đổi quyền',
     adminUnknownStatusError: 'Lỗi không xác định khi đổi trạng thái',
     adminConfirmDelete:
-      'Bạn có chắc chắn muốn xóa user này khỏi hệ thống vĩnh viễn không?',
+      'Xóa hồ sơ và quyền truy cập Gia Phả OS của người dùng này?',
     adminDeleted: 'Đã xóa người dùng thành công.',
     adminUnknownDeleteError: 'Lỗi không xác định khi xoá user',
     adminDemoCreateNotice:
@@ -509,6 +509,7 @@ export const messages = {
       'Dữ liệu riêng tư như số điện thoại, quê quán được phân quyền chặt chẽ, bảo vệ an toàn trên hệ thống đám mây.',
     login: 'Đăng nhập',
     signUp: 'Đăng ký',
+    inviteOnlyNotice: 'Vui lòng liên hệ quản trị viên gia phả để được cấp tài khoản.',
     loginDescription: 'Đăng nhập để truy cập gia phả.',
     signUpDescription: 'Tạo tài khoản thành viên mới.',
     demoNotice: 'Website Demo. Dữ liệu đều không có thật.',
@@ -1458,7 +1459,7 @@ export const messages = {
     adminUnknownRoleError: 'Unknown error while changing role',
     adminUnknownStatusError: 'Unknown error while changing status',
     adminConfirmDelete:
-      'Are you sure you want to permanently delete this user from the system?',
+      'Remove this user’s profile and access to Gia Phả OS?',
     adminDeleted: 'User deleted successfully.',
     adminUnknownDeleteError: 'Unknown error while deleting user',
     adminDemoCreateNotice: 'This is a demo site; creating users is restricted.',
@@ -1924,6 +1925,7 @@ export const messages = {
       'Private data such as phone numbers and hometowns is strictly permissioned and safely protected in the cloud.',
     login: 'Log in',
     signUp: 'Sign up',
+    inviteOnlyNotice: 'Contact your family tree administrator for an account.',
     loginDescription: 'Log in to access the family tree.',
     signUpDescription: 'Create a new member account.',
     demoNotice: 'Demo website. All data is fictional.',
